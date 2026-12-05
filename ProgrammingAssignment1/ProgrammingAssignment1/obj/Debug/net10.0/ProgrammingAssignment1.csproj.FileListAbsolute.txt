@@ -1,0 +1,16 @@
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\bin\Debug\net10.0\ProgrammingAssignment1.exe
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\bin\Debug\net10.0\ProgrammingAssignment1.deps.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\bin\Debug\net10.0\ProgrammingAssignment1.runtimeconfig.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\bin\Debug\net10.0\ProgrammingAssignment1.runtimeconfig.dev.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\bin\Debug\net10.0\ProgrammingAssignment1.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\bin\Debug\net10.0\ProgrammingAssignment1.pdb
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.GeneratedMSBuildEditorConfig.editorconfig
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.AssemblyInfoInputs.cache
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.AssemblyInfo.cs
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.csproj.CoreCompileInputs.cache
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\refint\ProgrammingAssignment1.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.pdb
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ProgrammingAssignment1.genruntimeconfig.cache
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\ref\ProgrammingAssignment1.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment1\ProgrammingAssignment1\obj\Debug\net10.0\Programm.2F66B450.Up2Date
