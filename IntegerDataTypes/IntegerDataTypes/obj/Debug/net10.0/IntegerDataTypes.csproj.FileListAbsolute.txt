@@ -1,0 +1,17 @@
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\bin\Debug\net10.0\IntegerDataTypes.exe
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\bin\Debug\net10.0\IntegerDataTypes.deps.json
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\bin\Debug\net10.0\IntegerDataTypes.runtimeconfig.json
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\bin\Debug\net10.0\IntegerDataTypes.runtimeconfig.dev.json
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\bin\Debug\net10.0\IntegerDataTypes.dll
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\bin\Debug\net10.0\IntegerDataTypes.pdb
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.AssemblyInfoInputs.cache
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.AssemblyInfo.cs
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.csproj.CoreCompileInputs.cache
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.sourcelink.json
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.dll
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\refint\IntegerDataTypes.dll
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.pdb
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerDataTypes.genruntimeconfig.cache
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\ref\IntegerDataTypes.dll
+C:\GameDev\C#Unity-Colorado\IntegerDataTypes\IntegerDataTypes\obj\Debug\net10.0\IntegerD.F232AB48.Up2Date
