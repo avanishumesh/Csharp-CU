@@ -1,0 +1,17 @@
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\bin\Debug\net10.0\Exercise8.exe
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\bin\Debug\net10.0\Exercise8.deps.json
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\bin\Debug\net10.0\Exercise8.runtimeconfig.json
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\bin\Debug\net10.0\Exercise8.runtimeconfig.dev.json
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\bin\Debug\net10.0\Exercise8.dll
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\bin\Debug\net10.0\Exercise8.pdb
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.GeneratedMSBuildEditorConfig.editorconfig
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.AssemblyInfoInputs.cache
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.AssemblyInfo.cs
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.csproj.CoreCompileInputs.cache
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.sourcelink.json
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.dll
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\refint\Exercise8.dll
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.pdb
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.genruntimeconfig.cache
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\ref\Exercise8.dll
+C:\GameDev\C#Unity-Colorado\Exercise8\Exercise8\obj\Debug\net10.0\Exercise8.csproj.Up2Date

@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|c:\\gamedev\\c#unity-colorado\\exercise9\\exercise9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|solutionrelative:exercise9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|c:\\gamedev\\c#unity-colorado\\exercise9\\exercise9\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|solutionrelative:exercise9\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|c:\\gamedev\\c#unity-colorado\\exercise9\\exercise9\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|solutionrelative:exercise9\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|c:\\gamedev\\c#unity-colorado\\exercise9\\exercise9\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|solutionrelative:exercise9\\rank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|c:\\gamedev\\c#unity-colorado\\exercise9\\exercise9\\suit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C351575D-976C-4146-47A6-FB884F619CF6}|Exercise9\\Exercise9.csproj|solutionrelative:exercise9\\suit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Deck.cs",
+              "RelativeDocumentMoniker": "Exercise9\\Deck.cs",
+              "ToolTip": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Deck.cs",
+              "RelativeToolTip": "Exercise9\\Deck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:44:48.727Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Card.cs",
+              "RelativeDocumentMoniker": "Exercise9\\Card.cs",
+              "ToolTip": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Card.cs",
+              "RelativeToolTip": "Exercise9\\Card.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:44:19.822Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rank.cs",
+              "DocumentMoniker": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Rank.cs",
+              "RelativeDocumentMoniker": "Exercise9\\Rank.cs",
+              "ToolTip": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Rank.cs",
+              "RelativeToolTip": "Exercise9\\Rank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:43:54.559Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Suit.cs",
+              "DocumentMoniker": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Suit.cs",
+              "RelativeDocumentMoniker": "Exercise9\\Suit.cs",
+              "ToolTip": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Suit.cs",
+              "RelativeToolTip": "Exercise9\\Suit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:43:19.983Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Program.cs",
+              "RelativeDocumentMoniker": "Exercise9\\Program.cs",
+              "ToolTip": "C:\\GameDev\\C#Unity-Colorado\\Exercise9\\Exercise9\\Program.cs",
+              "RelativeToolTip": "Exercise9\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:42:15.975Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
