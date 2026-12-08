@@ -1,0 +1,17 @@
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\bin\Debug\net10.0\ProgrammingAssignment2.exe
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\bin\Debug\net10.0\ProgrammingAssignment2.deps.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\bin\Debug\net10.0\ProgrammingAssignment2.runtimeconfig.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\bin\Debug\net10.0\ProgrammingAssignment2.runtimeconfig.dev.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\bin\Debug\net10.0\ProgrammingAssignment2.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\bin\Debug\net10.0\ProgrammingAssignment2.pdb
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.GeneratedMSBuildEditorConfig.editorconfig
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.AssemblyInfoInputs.cache
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.AssemblyInfo.cs
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.csproj.CoreCompileInputs.cache
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.sourcelink.json
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\refint\ProgrammingAssignment2.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.pdb
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ProgrammingAssignment2.genruntimeconfig.cache
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\ref\ProgrammingAssignment2.dll
+C:\GameDev\C#Unity-Colorado\ProgrammingAssignment2\ProgrammingAssignment2\obj\Debug\net10.0\Programm.1A63B450.Up2Date

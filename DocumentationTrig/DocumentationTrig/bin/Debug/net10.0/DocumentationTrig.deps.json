@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DocumentationTrig/1.0.0": {
+        "runtime": {
+          "DocumentationTrig.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DocumentationTrig/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

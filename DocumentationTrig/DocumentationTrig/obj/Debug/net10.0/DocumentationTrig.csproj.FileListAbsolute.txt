@@ -1,0 +1,17 @@
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\bin\Debug\net10.0\DocumentationTrig.exe
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\bin\Debug\net10.0\DocumentationTrig.deps.json
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\bin\Debug\net10.0\DocumentationTrig.runtimeconfig.json
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\bin\Debug\net10.0\DocumentationTrig.runtimeconfig.dev.json
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\bin\Debug\net10.0\DocumentationTrig.dll
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\bin\Debug\net10.0\DocumentationTrig.pdb
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.GeneratedMSBuildEditorConfig.editorconfig
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.AssemblyInfoInputs.cache
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.AssemblyInfo.cs
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.csproj.CoreCompileInputs.cache
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.sourcelink.json
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.dll
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\refint\DocumentationTrig.dll
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.pdb
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\DocumentationTrig.genruntimeconfig.cache
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\ref\DocumentationTrig.dll
+C:\GameDev\C#Unity-Colorado\DocumentationTrig\DocumentationTrig\obj\Debug\net10.0\Document.2FC94BE4.Up2Date
